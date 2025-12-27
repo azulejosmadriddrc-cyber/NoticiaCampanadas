@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Protección Animal Pega la Campanada</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto&display=swap" rel="stylesheet">
+<style>
+    body {
+        margin: 0;
+        font-family: 'Roboto', sans-serif;
+        background-color: #f4f4f4;
+        color: #333;
+    }
+
+    /* Cabecera tipo medio digital */
+    .site-header {
+        background-color: #e74c3c;
+        color: white;
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .site-logo {
+        font-family: 'Merriweather', serif;
+        font-size: 2.2em;
+        font-weight: 700;
+    }
+    .nav {
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+    .nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.2s;
+    }
+    .nav a:hover {
+        text-decoration: underline;
+    }
+
+    /* Contenedor principal */
+    .container {
+        display: flex;
+        max-width: 1200px;
+        margin: 20px auto;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    main {
+        flex: 3;
+        background-color: #fff;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        overflow: hidden;
+    }
+
+    header h1 {
+        font-family: 'Merriweather', serif;
+        font-size: 2.2em;
+        margin: 25px;
+        color: #c0392b;
+    }
+    header p {
+        font-size: 1.1em;
+        margin: 0 25px 25px 25px;
+        color: #555;
+    }
+
+    /* Imagen parallax con sombreado */
+    .news-image {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        background-attachment: fixed;
+        box-shadow: inset 0 0 50px rgba(0,0,0,0.2);
+    }
+
+    article {
+        padding: 25px;
+    }
+
+    article p {
+        line-height: 1.8;
+        margin-bottom: 25px;
+        font-size: 1.05em;
+    }
+
+    /* Bloques de cita destacados */
+    blockquote {
+        font-style: italic;
+        font-size: 1.3em;
+        color: #333;
+        border-left: 6px solid #e74c3c;
+        padding-left: 25px;
+        margin: 25px 0;
+        background-color: #fff0ef;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        transition: transform 0.2s;
+    }
+    blockquote:hover {
+        transform: scale(1.02);
+    }
+
+    .highlight {
+        font-style: italic;
+        color: #c0392b;
+        font-weight: bold;
+    }
+
+    aside {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .aside-box {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        transition: transform 0.2s;
+    }
+    .aside-box:hover {
+        transform: translateY(-3px);
+    }
+
+    .aside-box h3 {
+        margin-top: 0;
+        color: #e74c3c;
+        font-size: 1.2em;
+    }
+
+    /* Botones sociales animados */
+    .social-buttons {
+        display: flex;
+        gap: 10px;
+    }
+    .social-buttons a {
+        flex: 1;
+        text-decoration: none;
+        color: white;
+        padding: 12px;
+        border-radius: 6px;
+        text-align: center;
+        font-weight: bold;
+        transition: all 0.3s;
+    }
+    .social-buttons a:hover {
+        transform: translateY(-2px);
+        opacity: 0.9;
+    }
+    .facebook { background-color: #3b5998; }
+    .twitter { background-color: #1da1f2; }
+    .whatsapp { background-color: #25d366; }
+
+    footer {
+        text-align: center;
+        color: #888;
+        margin: 50px 0 20px 0;
+        font-size: 0.9em;
+    }
+
+    @media (max-width: 900px) {
+        .container {
+            flex-direction: column;
+        }
+        .nav {
+            justify-content: center;
+        }
+        .news-image {
+            height: 250px;
+            background-attachment: scroll;
+        }
+    }
+</style>
+</head>
+<body>
+
+    <!-- Cabecera tipo medio digital profesional -->
+    <div class="site-header">
+        <div class="site-logo">NoticiasHoy</div>
+        <nav class="nav">
+            <a href="#">Inicio</a>
+            <a href="#">Nacional</a>
+            <a href="#">Internacional</a>
+            <a href="#">Cultura</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </div>
+
+    <div class="container">
+        <main>
+            <header>
+                <h1>La Protección Animal Pega la Campanada</h1>
+                <p>La Protectora de Animales "La Madrileña" se suma a la despedida del año con mucho ternura</p>
+            </header>
+
+            <img src="https://i.ibb.co/gscY6QK/campanadas-protectora-jpg.jpg" alt="Campanadas con la protectora de animales" class="news-image">
+
+            <article>
+                <p>Tras conocerse la noticia de que el grupo Estopa y Chenoa serían los presentadores de las Campanadas de este 2025, televisión española ha anunciado una sorpresa para despedir el año: la Protectora de Animales <strong>"La Madrileña"</strong> será la invitada especial justo antes de la media noche. Según fuentes del programa, la presencia de la protectora busca <span class="highlight">“traer un toque de ternura y maullidos a la Nochevieja”</span>.</p>
+
+                <p>Chenoa, tras participar en el programa "Dog House", ha comentado muy emocionada: 
+                    <blockquote>“Siempre pensamos en fuegos artificiales, brindis y uvas… pero este año, añadimos ladridos y ronroneos”.</blockquote>
+                </p>
+
+                <p>Desde La Madrileña reconocen que la noticia fue recibida <span class="highlight">“con sorpresa, emoción y muchas risas”</span>, y aseguran que aprovecharán el momento para recordar la importancia de la adopción responsable y el respeto hacia los animales.</p>
+
+                <p>Los presentadores realizarán una conexión en directo con el albergue justo antes de los cuartos, donde contarán con la presencia de varios voluntarios, así como varios perros. Por su parte, Begoña Cañaca y Mónica Puyo, voluntarias y portavoces de la asociación, han asegurado que desde que les dieron la noticia han estado ensayando y practicando para evitar atragantamientos.</p>
+
+                <p>Quien sabe, quizá el 2025 acabe con más lamidos que confeti… ¡y con más corazones adoptando amigos peludos!</p>
+            </article>
+        </main>
+
+        <aside>
+            <div class="aside-box">
+                <h3>Compartir Noticia</h3>
+                <div class="social-buttons">
+                    <a href="#" class="facebook">Facebook</a>
+                    <a href="#" class="twitter">Twitter</a>
+                    <a href="#" class="whatsapp">WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="aside-box">
+                <h3>Noticias Relacionadas</h3>
+                <ul>
+                    <li><a href="#">Estopa confirma su regreso a televisión</a></li>
+                    <li><a href="#">Chenoa y su amor por los animales</a></li>
+                    <li><a href="#">Adopción responsable: consejos para principiantes</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        &copy; 2025 NoticiasHoy. Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
